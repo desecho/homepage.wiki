@@ -1,0 +1,1 @@
+CDN is here - https://cdn.samarchyan.me/
